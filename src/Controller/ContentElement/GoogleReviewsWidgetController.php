@@ -27,7 +27,7 @@ class GoogleReviewsWidgetController extends AbstractContentElementController
     {
         $GLOBALS['TL_CSS'][] = 'bundles/contaogooglereviewswidget/css/google-reviews-widget.css|static';
 
-        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/contaogooglereviewswidget/js/google-reviews-widget.js|static';
+        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/contaogooglereviewswidget/js/google-reviews-widget.js|static|defer'; // defer: blockiert das Rendern nicht, Skript wartet ohnehin auf DOMContentLoaded
 
         $reviews = $this->googleReviewsService->getReviews(
             $model->google_api_key,

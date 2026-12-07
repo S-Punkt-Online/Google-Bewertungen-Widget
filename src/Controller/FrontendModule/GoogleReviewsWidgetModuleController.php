@@ -26,7 +26,7 @@ class GoogleReviewsWidgetModuleController extends AbstractFrontendModuleControll
     protected function getResponse(Template $template, ModuleModel $model, Request $request): Response
     {
         $GLOBALS['TL_CSS'][] = 'bundles/contaogooglereviewswidget/css/google-reviews-widget.css|static';
-        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/contaogooglereviewswidget/js/google-reviews-widget.js|static';
+        $GLOBALS['TL_JAVASCRIPT'][] = 'bundles/contaogooglereviewswidget/js/google-reviews-widget.js|static|defer'; // defer: blockiert das Rendern nicht, Skript wartet ohnehin auf DOMContentLoaded
 
         $reviews = $this->googleReviewsService->getReviews(
             $model->google_api_key,
