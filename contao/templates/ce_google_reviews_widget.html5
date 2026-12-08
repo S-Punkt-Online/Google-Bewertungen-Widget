@@ -46,9 +46,8 @@ https://fontawesome.com License - https://fontawesome.com/license/free Copyright
         <a href="<?= htmlspecialchars((string) $this->googleReviewUrl, ENT_QUOTES) ?>"
            target="_blank"
            rel="noopener"
-           class="rsce_google_review__button"
-           aria-label="Alle Google-Bewertungen ansehen">
-          <span>Alle Bewertungen anzeigen</span>
+           class="rsce_google_review__button">
+          <span>Alle Bewertungen anzeigen</span><span class="rsce_google_review__sr"> auf Google (öffnet in neuem Tab)</span>
         </a>
       <?php endif; ?>
     </div>
